@@ -1,0 +1,100 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Silva Farias, Roselane": {
+      "orcid": "0000-0003-4623-1528",
+      "affiliations": [
+        {
+          "name": "Universidade Federal da Bahia",
+          "identifier": "https://ror.org/03k3p7647",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Tavares, Dhyego": {
+      "orcid": "0009-0005-1061-9733",
+      "affiliations": [
+        {
+          "name": "Universidade Federal da Bahia",
+          "identifier": "https://ror.org/03k3p7647",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Vivas Miranda, José Garcia": {
+      "orcid": "0000-0002-7752-8319",
+      "affiliations": [
+        {
+          "name": "Universidade Federal da Bahia"
+        }
+      ]
+    },
+    "Almeida, Eduardo": {
+      "orcid": "0000-0002-9312-6715",
+      "affiliations": [
+        {
+          "name": "Universidade Federal da Bahia",
+          "identifier": "https://ror.org/03k3p7647",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22583908",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001811",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.14 GB (82 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains raw EEG recordings collected to investigate the cognitive demands of software testing activities. It comprises 40 recording files totaling approximately 4.5 hours. The data are organized in BIDS format and derive from a previously published public deposit.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "software testing"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "software engineering"
+    },
+    {
+      "term": "program comprehension"
+    }
+  ],
+  "source_hash": "9740ab56f5f4d620c42dbf4e89a7ce90ae05a3f48cfdb59b70d1bc70b5e89b4a"
+}
