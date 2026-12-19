@@ -14,3 +14,8 @@ Source: https://doi.org/10.5281/zenodo.22583908
 
 ## Task Structure
 Per the linked Zenodo release (DOI: 10.5281/zenodo.22583908), each of the 8 participants has 5 recordings: 1 resting baseline recording and 4 software-testing task recordings (40 recordings total).
+
+
+## Verified File Counts
+- **Participants:** 40
+- **EEG Recordings:** 40
