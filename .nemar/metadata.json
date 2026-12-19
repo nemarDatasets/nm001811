@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
+  "description": "EEG recordings from 8 participants performing software testing activities, collected to investigate the cognitive demands of these tasks. Each participant has five recordings: one resting baseline and four software-testing task recordings, for 40 recordings and about 4.5 hours of data in total. The data are a BIDS-formatted version of a previously published public Zenodo dataset.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Silva Farias, Roselane": {
       "orcid": "0000-0003-4623-1528",
@@ -41,6 +45,23 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "software testing"
+    },
+    {
+      "term": "cognitive load"
+    },
+    {
+      "term": "cognitive demands"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22583908",
@@ -58,14 +79,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.14 GB (82 files)"
   ],
@@ -76,25 +94,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset contains raw EEG recordings collected to investigate the cognitive demands of software testing activities. It comprises 40 recording files totaling approximately 4.5 hours. The data are organized in BIDS format and derive from a previously published public deposit.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "software testing"
-    },
-    {
-      "term": "cognitive load"
-    },
-    {
-      "term": "software engineering"
-    },
-    {
-      "term": "program comprehension"
-    }
-  ],
-  "source_hash": "9740ab56f5f4d620c42dbf4e89a7ce90ae05a3f48cfdb59b70d1bc70b5e89b4a"
+  "methods_description": "Each of the 8 participants completed 1 resting baseline recording and 4 software-testing task recordings, giving 40 raw EEG recordings.",
+  "source_hash": "0ad0c25f854d9007add7267cc67b23bdbda34d76f373a018f3dc8f955c84c436"
 }
