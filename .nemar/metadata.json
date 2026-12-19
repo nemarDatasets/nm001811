@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "description": "EEG recordings from 8 participants performing software testing activities, collected to investigate the cognitive demands of these tasks. Each participant has five recordings: one resting baseline and four software-testing task recordings, for 40 recordings and about 4.5 hours of data in total. The data are a BIDS-formatted version of a previously published public Zenodo dataset.",
+  "description": "This dataset contains raw EEG recordings collected to investigate the cognitive demands of software testing activities. It includes 8 participants, each with one resting baseline recording and four software-testing task recordings, for 40 recordings and about 4.5 hours of data in total. The data are organized in BIDS format.",
+  "methods_description": "Each of the 8 participants completed 5 EEG recordings: 1 resting baseline and 4 software-testing tasks, giving 40 recordings and approximately 4.53 hours of data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,7 +57,7 @@
       "term": "cognitive load"
     },
     {
-      "term": "cognitive demands"
+      "term": "software engineering"
     },
     {
       "term": "resting state"
@@ -97,6 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Each of the 8 participants completed 1 resting baseline recording and 4 software-testing task recordings, giving 40 raw EEG recordings.",
-  "source_hash": "0ad0c25f854d9007add7267cc67b23bdbda34d76f373a018f3dc8f955c84c436"
+  "source_hash": "1329d70c86935a98b6653a26774dce77a5dc9211b9028676f1f8a44f1c3d5f09"
 }
