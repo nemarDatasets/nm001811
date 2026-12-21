@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `Investigating Cognitive De
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 40
+- **Subjects Analyzed**: 40 (these are the 40 recordings; the dataset has 8 participants with 5 sessions each, see the top-level README)
 - **Recordings Loaded**: 40 / 40
 - **Total Recording Duration**: 4.5286 hours
 - **Sampling Frequencies (Hz)**: 1000.0

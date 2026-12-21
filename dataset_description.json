@@ -2,12 +2,12 @@
   "Name": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Silva Farias, Roselane",
     "Tavares, Dhyego",
-    "Vivas Miranda, Jos\u00e9 Garcia",
+    "Vivas Miranda, José Garcia",
     "Almeida, Eduardo"
   ],
   "SourceDatasets": [
@@ -16,7 +16,12 @@
       "Version": "1"
     }
   ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5753/sast.2026.31048",
+    "https://sol.sbc.org.br/index.php/sast/article/view/45860",
+    "https://doi.org/10.5281/zenodo.22583908"
+  ],
   "EthicsApprovals": [
-    "Ethical Considerations The study was approved by the appropriate institutional ethics committee. (Source: https://doi.org/10.5281/zenodo.22583908)"
+    "Approved by the Research Ethics Committee of the School of Nursing at the Federal University of Bahia (UFBA), Salvador, Bahia, Brazil (May 2024; Approval No. 78645624.2.0000.5531). (Silva Farias et al., SAST 2026, doi:10.5753/sast.2026.31048)"
   ]
 }
