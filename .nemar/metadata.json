@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "description": "This dataset contains raw EEG recordings collected to investigate the cognitive demands of software testing activities. It includes 8 participants, each with one resting baseline recording and four software-testing task recordings, for 40 recordings and about 4.5 hours of data in total. The data are organized in BIDS format.",
-  "methods_description": "Each of the 8 participants completed 5 EEG recordings: 1 resting baseline and 4 software-testing tasks, giving 40 recordings and approximately 4.53 hours of data.",
+  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions include an eyes-open resting-state baseline and four task conditions: test automation code comprehension, syntax error identification, logic error identification, and test case design. The dataset comprises 40 recordings (68 channels, 1000 Hz, about 4.5 hours in total).",
+  "methods_description": "EEG was recorded with 68 channels at 1000 Hz in BrainVision format. Each of the 8 participants completed five sessions: a resting-state eyes-open baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -57,10 +57,13 @@
       "term": "cognitive load"
     },
     {
-      "term": "software engineering"
+      "term": "program comprehension"
     },
     {
       "term": "resting state"
+    },
+    {
+      "term": "software engineering"
     }
   ],
   "related_identifiers": [
@@ -77,6 +80,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001811",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5753/sast.2026.31048",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -98,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1329d70c86935a98b6653a26774dce77a5dc9211b9028676f1f8a44f1c3d5f09"
+  "source_hash": "ea6a33aa87b1bf7bb5763f9f1a794f7ca82b5000aa3349d4b9c2c45e7246c342"
 }
