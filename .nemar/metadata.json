@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions include an eyes-open resting-state baseline and four task conditions: test automation code comprehension, syntax error identification, logic error identification, and test case design. The dataset comprises 40 recordings (68 channels, 1000 Hz, about 4.5 hours in total).",
-  "methods_description": "EEG was recorded with 68 channels at 1000 Hz in BrainVision format. Each of the 8 participants completed five sessions: a resting-state eyes-open baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files.",
+  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions comprise an eyes-open resting baseline and four tasks: test automation code comprehension, syntax error identification, logic error identification, and test case design. The dataset contains 40 recordings (about 4.5 hours) with 68 EEG channels sampled at 1000 Hz.",
+  "methods_description": "68-channel EEG was recorded with BrainVision at 1000 Hz from 8 professional software testers across five sessions: an eyes-open resting baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files. The study was approved by the Research Ethics Committee of the School of Nursing at the Federal University of Bahia.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -57,7 +57,7 @@
       "term": "cognitive load"
     },
     {
-      "term": "program comprehension"
+      "term": "code comprehension"
     },
     {
       "term": "resting state"
@@ -106,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ea6a33aa87b1bf7bb5763f9f1a794f7ca82b5000aa3349d4b9c2c45e7246c342"
+  "source_hash": "bc1e20f16d24dae300d5d596016ea2ee0e0e9612c959c256b4b189777fcd9fb0"
 }
