@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions comprise an eyes-open resting baseline and four tasks: test automation code comprehension, syntax error identification, logic error identification, and test case design. The dataset contains 40 recordings (about 4.5 hours) with 68 EEG channels sampled at 1000 Hz.",
-  "methods_description": "68-channel EEG was recorded with BrainVision at 1000 Hz from 8 professional software testers across five sessions: an eyes-open resting baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files. The study was approved by the Research Ethics Committee of the School of Nursing at the Federal University of Bahia.",
+  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions comprise an eyes-open resting baseline and four tasks: test automation code comprehension, syntax error identification, logic error identification, and test case design. Recordings used 68 channels sampled at 1000 Hz, totaling about 4.5 hours.",
+  "methods_description": "68-channel EEG was recorded in BrainVision format at 1000 Hz from 8 professional software testers across 5 sessions each: a resting-state eyes-open baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -57,13 +57,10 @@
       "term": "cognitive load"
     },
     {
-      "term": "code comprehension"
+      "term": "program comprehension"
     },
     {
       "term": "resting state"
-    },
-    {
-      "term": "software engineering"
     }
   ],
   "related_identifiers": [
@@ -94,7 +91,7 @@
     "eeg"
   ],
   "sizes": [
-    "4.14 GB (82 files)"
+    "4.14 GB (122 files)"
   ],
   "formats": [
     ".eeg",
@@ -106,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bc1e20f16d24dae300d5d596016ea2ee0e0e9612c959c256b4b189777fcd9fb0"
+  "source_hash": "ac5040254e5f00ad4eb01fd7573cfba4a658d517d3a7c74766d9ba614b281ae9"
 }
