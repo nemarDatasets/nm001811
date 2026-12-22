@@ -1,3 +1,5 @@
+1.0.2	2026-12-22
+  - Reconciled derivatives/neuralreport/report.html git-annex pointer to the stored S3 object; bumped Version to 1.0.2.
 1.0.1	2026-12-20
   - Regrouped the 40 recordings into 8 participants (sub-001 to sub-008) with 5 sessions each (ses-IBOE, ses-BL01 to ses-BL04), replacing the earlier one-subject-per-recording layout.
   - Set session acquisition times to n/a in the per-session scans files.
