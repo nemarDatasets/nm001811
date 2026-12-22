@@ -1,9 +1,12 @@
+1.0.3	2026-12-22
+	- Uploaded all 40 sub-*/ses-*/eeg/*.vhdr BrainVision header annex objects to NEMAR storage so all 81 annexed files (40 .vhdr, 40 .eeg, and derivatives/neuralreport/report.html) are present; bumped Version to 1.0.3.
+
 1.0.2	2026-12-22
-  - Reconciled derivatives/neuralreport/report.html git-annex pointer to the stored S3 object; bumped Version to 1.0.2.
+	- Reconciled derivatives/neuralreport/report.html git-annex pointer to the stored S3 object; bumped Version to 1.0.2.
 1.0.1	2026-12-20
-  - Regrouped the 40 recordings into 8 participants (sub-001 to sub-008) with 5 sessions each (ses-IBOE, ses-BL01 to ses-BL04), replacing the earlier one-subject-per-recording layout.
-  - Set session acquisition times to n/a in the per-session scans files.
-  - Updated the BrainVision header and marker file references and the task names in the JSON sidecars to the new file names.
-  - Recorded verified UFBA School of Nursing Research Ethics Committee approval (Approval No. 78645624.2.0000.5531; Silva Farias et al., SAST 2026) in EthicsApprovals and README.md; participants.json now describes participant_id only.
+	- Regrouped the 40 recordings into 8 participants (sub-001 to sub-008) with 5 sessions each (ses-IBOE, ses-BL01 to ses-BL04), replacing the earlier one-subject-per-recording layout.
+	- Set session acquisition times to n/a in the per-session scans files.
+	- Updated the BrainVision header and marker file references and the task names in the JSON sidecars to the new file names.
+	- Recorded verified UFBA School of Nursing Research Ethics Committee approval (Approval No. 78645624.2.0000.5531; Silva Farias et al., SAST 2026) in EthicsApprovals and README.md; participants.json now describes participant_id only.
 1.0.0	2026-12-19
-  - Updated README with exact verified participant (40) and recording (40) counts.
+	- Updated README with exact verified participant (40) and recording (40) counts.

@@ -2,12 +2,12 @@
   "Name": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Silva Farias, Roselane",
     "Tavares, Dhyego",
-    "Vivas Miranda, Jos\u00e9 Garcia",
+    "Vivas Miranda, José Garcia",
     "Almeida, Eduardo"
   ],
   "SourceDatasets": [
