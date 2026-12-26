@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study",
-  "description": "Raw BrainVision EEG recordings from 8 professional software testers, each completing 5 sessions, collected to study the cognitive demands of software testing activities. Sessions comprise an eyes-open resting baseline and four tasks: test automation code comprehension, syntax error identification, logic error identification, and test case design. Recordings used 68 channels sampled at 1000 Hz, totaling about 4.5 hours.",
-  "methods_description": "68-channel EEG was recorded in BrainVision format at 1000 Hz from 8 professional software testers across 5 sessions each: a resting-state eyes-open baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files.",
+  "description": "Raw 68-channel BrainVision EEG recordings (1000 Hz) from 8 professional software testers, each completing 5 sessions, to investigate the cognitive demands of software testing activities. Sessions comprise an eyes-open resting-state baseline and four tasks: test automation code comprehension, syntax error identification, logic error identification, and test case design. Total recording time is about 4.5 hours across 40 recordings.",
+  "methods_description": "EEG was recorded with 68 channels at 1000 Hz in BrainVision format from 8 software testers. Each participant completed five sessions: an eyes-open resting baseline used to normalise activity, and four software testing tasks. Some recordings include a Status trigger channel and event files. The study was approved by the Research Ethics Committee of the School of Nursing at the Federal University of Bahia.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,6 +61,11 @@
     },
     {
       "term": "resting state"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -91,7 +96,7 @@
     "eeg"
   ],
   "sizes": [
-    "4.14 GB (122 files)"
+    "4.14 GB (82 files)"
   ],
   "formats": [
     ".eeg",
@@ -103,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ac5040254e5f00ad4eb01fd7573cfba4a658d517d3a7c74766d9ba614b281ae9"
+  "source_hash": "0ef9b3d317ade95a8fb9d18d913c43cd6c6edb4472e692987aa53bf14129a559"
 }
