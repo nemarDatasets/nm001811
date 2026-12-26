@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001811-blue)](https://doi.org/10.82901/nemar.nm001811)
+
 # Investigating Cognitive Demands in Software Testing Activities: An EEG-Based Experimental Study
 
 Raw BrainVision EEG recordings from 8 professional software testers, 5 sessions each, collected to study the cognitive demands of software testing activities.
